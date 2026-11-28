@@ -27,7 +27,7 @@ Please pick corresponding version with Quarkus version:
 |3.40.x -        |0.8.x              |
 |4.0.x  -        |0.9.x              |
 
-Notice: DevService not supported yet.
+Notice: DevService not tested yet.
 
 ## Installation
 
