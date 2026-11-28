@@ -8,7 +8,7 @@
   </parent>
   <groupId>io.quarkiverse.quarkus-reactive-h2-client</groupId>
   <artifactId>quarkus-reactive-h2-client-parent</artifactId>
-  <version>999-SNAPSHOT</version>
+  <version>0.9.0</version>
   <packaging>pom</packaging>
   <name>Quarkus Reactive H2 Client - Parent</name>
   <modules>
@@ -19,7 +19,7 @@
     <connection>scm:git:git@github.com:quarkiverse/quarkus-reactive-h2-client.git</connection>
     <developerConnection>scm:git:git@github.com:quarkiverse/quarkus-reactive-h2-client.git</developerConnection>
     <url>https://github.com/quarkiverse/quarkus-reactive-h2-client</url>
-    <tag>HEAD</tag>
+    <tag>0.9.0</tag>
   </scm>
   <properties>
     <compiler-plugin.version>3.14.1</compiler-plugin.version>
@@ -47,7 +47,7 @@
           <configuration>
             <rules>
               <!-- Forces all transitive dependencies to use the identical version -->
-              <dependencyConvergence/>
+              <dependencyConvergence />
             </rules>
             <fail>true</fail>
           </configuration>
